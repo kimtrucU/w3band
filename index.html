@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Band</title>
+
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header id="myNavbar">
+        <div class="content">
+
+            <ul id="nav">
+                <li><a href="#">Home</a></li>
+                <li><a href="#band">Band</a></li>
+                <li><a href="#tour">Tour</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <a href="#">
+                        More
+                        <i class="fa fa-caret-down"></i>
+                    </a>
+                    <ul class="subnav">
+                        <li><a href="#">Merchandise</a></li>
+                        <li><a href="#">Extras</a></li>
+                        <li><a href="#">Media</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <div class="nav-right">
+                <div class="search-btn">
+                    <i class="fa fa-search"></i>
+                </div>
+
+                <div class="mobile-menu-btn" onclick="toggleMenu()">
+                    <i class="fa fa-bars"></i>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Slideshow -->
+    <div class="w3-display-container w3-center">
+        <div class="mySlides w3-display-container w3-center">
+            <img src="./assets/img/slider/slider1.jpg" alt="Slide 1" style="width:100%">
+            <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
+                <h3>New York</h3>
+                <p>The atmosphere in New York is lorem ipsum.</p>
+            </div>
+        </div>
+
+        <div class="mySlides w3-display-container w3-center">
+            <img src="./assets/img/slider/slider2.jpg" style="width:100%">
+            <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
+                <h3>Chicago</h3>
+                <p>Thank you, Chicago - A night we won't forget.</p>
+            </div>
+        </div>
+
+        <div class="mySlides w3-display-container w3-center">
+            <img src="./assets/img/slider/slider3.jpg" style="width:100%">
+            <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
+                <h3>Los Angeles</h3>
+                <p>Even though the traffic was a mess, we had the best time playing at Venice Beach!</p>
+            </div>
+        </div>
+
+     
+
+        <button class="w3-button w3-light-grey w3-display-left w3-padding-16"
+            onclick="changeSlide(-1)">&#10094;</button>
+        <button class="w3-button w3-light-grey w3-display-right w3-padding-16"
+            onclick="changeSlide(1)">&#10095;</button>
+    </div>
+
+    <!-- Phần giới thiệu ban nhạc -->
+    <div class="w3-container w3-content w3-center w3-padding-64" style="max-width: 800px;" id="band">
+
+        <h2 class="w3-wide">THE BAND</h2>
+        <p class="w3-opacity">
+            <i>We love music</i>
+        </p>
+
+        <p class="w3-justify">
+            We have created a fictional band website. Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+            et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+        </p>
+
+        <div class="w3-row w3-padding-32 w3-section">
+
+            <div class="w3-col m4 w3-container w3-margin-bottom">
+                <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Random Name" class="w3-hover-opacity"
+                    style="width: 100%;">
+
+                <div class="w3-container w3-white">
+                    <p><b>Name</b></p>
+                </div>
+            </div>
+
+            <div class="w3-col m4 w3-container w3-margin-bottom">
+                <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Random Name" class="w3-hover-opacity"
+                    style="width: 100%;">
+
+                <div class="w3-container w3-white">
+                    <p><b>Name</b></p>
+                </div>
+            </div>
+
+            <div class="w3-col m4 w3-container w3-margin-bottom">
+                <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Random Name" class="w3-hover-opacity"
+                    style="width: 100%;">
+
+                <div class="w3-container w3-white">
+                    <p><b>Name</b></p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
