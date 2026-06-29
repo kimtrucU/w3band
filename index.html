@@ -4,299 +4,342 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>The Band</title>
 
+    <!-- W3.CSS -->
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:300,400,700">
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Animate.css (hiệu ứng chữ slider) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- AOS - Animation on Scroll -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 
-    <link rel="stylesheet" href="./assets/css/style.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/styles.css">
 </head>
 
 <body>
 
-    <!-- Navbar -->
-    <<div class="w3-top">
-        <div class="w3-bar w3-black w3-card">
-
-            <a href="#" class="w3-bar-item w3-button w3-padding-large">git add .HOME</a>
-            <a href="#band" class="w3-bar-item w3-button w3-padding-large w3-hide-small"> BAND</a>
-            <a href="#tour" class="w3-bar-item w3-button w3-padding-large w3-hide-small">  TOUR </a>
-            <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hide-small">CONTACT</a>
-
-            <div class="w3-dropdown-hover w3-hide-small">
-                <button class="w3-button w3-padding-large">
-                    MORE
-                    <i class="fa fa-caret-down"></i>
+    <!-- ===== NAVBAR ===== -->
+    <header>
+        <nav id="myNavbar" class="navbar navbar-expand-lg navbar-dark bg-dark shadow-lg py-3 fixed-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-3 text-warning" href="#"> The Band </a>
+                <button class="navbar-toggler border-0 shadow-none mobile-menu-btn" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
                 </button>
-
-                <div class="w3-dropdown-content w3-bar-block w3-card-4">
-                    <a href="#" class="w3-bar-item w3-button">Merchandise</a>
-                    <a href="#" class="w3-bar-item w3-button">Extras</a>
-                    <a href="#" class="w3-bar-item w3-button">Media</a>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul id="nav" class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item mx-2"><a class="nav-link active fw-bold" href="#">Home</a></li>
+                        <li class="nav-item mx-2"><a class="nav-link fw-bold" href="#band">Band</a></li>
+                        <li class="nav-item mx-2"><a class="nav-link fw-bold" href="#tour">Tour</a></li>
+                        <li class="nav-item mx-2"><a class="nav-link fw-bold" href="#contact">Contact</a></li>
+                        <!-- Dropdown -->
+                        <li class="nav-item dropdown mx-2">
+                            <a class="nav-link dropdown-toggle fw-bold" href="#" role="button"
+                                data-bs-toggle="dropdown">More</a>
+                            <ul class="dropdown-menu subnav shadow border-0 rounded-4">
+                                <li><a class="dropdown-item" href="#">Merchandise</a></li>
+                                <li><a class="dropdown-item" href="#">Extras</a></li>
+                                <li><a class="dropdown-item" href="#">Media</a></li>
+                            </ul>
+                        </li>
+                        <!-- Search -->
+                        <li class="nav-item ms-lg-3">
+                            <button class="btn btn-outline-warning rounded-pill px-4 search-btn">
+                                <i class="fa fa-search"></i>
+                            </button>
+                        </li>
+                    </ul>
                 </div>
             </div>
+        </nav>
+    </header>
 
-            <a href="javascript:;" class="w3-bar-item w3-button w3-right w3-hide-small w3-hover-red">
-                <i class="fa fa-search"></i>
-            </a>
-
-            <a href="javascript:;" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium"
-                onclick="toggleMenu()">
-                <i class="fa fa-bars"></i>
-            </a>
-
-        </div>
-        </div>
-
-        <!-- Navbar on small screens -->
-        <div id="navDemo" class="w3-bar-block w3-black w3-hide w3-hide-large w3-hide-medium w3-top"
-            style="margin-top:46px">
-            <a href="#band" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">BAND</a>
-            <a href="#tour" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">TOUR</a>
-            <a href="#contact" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">CONTACT</a>
-        </div>
-
-        <!-- Slideshow -->
+    <!-- ===== SLIDER ===== -->
+    <div class="slider-wrapper">
         <div class="w3-display-container w3-center">
+            <!-- Slide 1 -->
             <div class="mySlides w3-display-container w3-center">
-                <img src="./assets/img/slider/slider1.jpg" alt="Slide 1" style="width:100%">
-                <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
-                    <h3>New York</h3>
-                    <p>The atmosphere in New York is lorem ipsum.</p>
+                <img src="./assets/img/slider/slider1.jpg" alt="New York">
+                <div class="slide-caption w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
+                    <h3 class="animate__animated animate__fadeInUp">New York</h3>
+                    <p class="animate__animated animate__fadeInUp animate__delay-1s">The atmosphere in New York is lorem ipsum.</p>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="mySlides w3-display-container w3-center">
+                <img src="./assets/img/slider/slider2.jpg" alt="Chicago">
+                <div class="slide-caption w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
+                    <h3 class="animate__animated animate__fadeInUp">Chicago</h3>
+                    <p class="animate__animated animate__fadeInUp animate__delay-1s">Thank you, Chicago - A night we won't forget.</p>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="mySlides w3-display-container w3-center">
+                <img src="./assets/img/slider/slider3.jpg" alt="Los Angeles">
+                <div class="slide-caption w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
+                    <h3 class="animate__animated animate__fadeInUp">Los Angeles</h3>
+                    <p class="animate__animated animate__fadeInUp animate__delay-1s">Even though the traffic was a mess, we had the best time at Venice Beach!</p>
                 </div>
             </div>
 
-            <div class="mySlides w3-display-container w3-center">
-                <img src="./assets/img/slider/slider2.jpg" style="width:100%">
-                <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
-                    <h3>Chicago</h3>
-                    <p>Thank you, Chicago - A night we won't forget.</p>
-                </div>
-            </div>
-
-            <div class="mySlides w3-display-container w3-center">
-                <img src="./assets/img/slider/slider3.jpg" style="width:100%">
-                <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
-                    <h3>Los Angeles</h3>
-                    <p>Even though the traffic was a mess, we had the best time playing at Venice Beach!</p>
-                </div>
-            </div>
-
-            <div class="mySlides w3-display-container w3-center">
-                <img src="./assets/img/slider/slider4.jpg" style="width:100%">
-                <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
-                    <h3>San Francisco</h3>
-                    <p>Amazing show with incredible fans!</p>
-                </div>
-            </div>
-
-            <button class="w3-button w3-light-grey w3-display-left w3-padding-16"
-                onclick="changeSlide(-1)">&#10094;</button>
-            <button class="w3-button w3-light-grey w3-display-right w3-padding-16"
-                onclick="changeSlide(1)">&#10095;</button>
+            <button class="w3-button w3-light-grey w3-display-left w3-padding-16" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="w3-button w3-light-grey w3-display-right w3-padding-16" onclick="changeSlide(1)">&#10095;</button>
         </div>
+    </div>
 
-        <!-- The Band section -->
-        <div class="w3-container w3-content w3-center w3-padding-64" style="max-width:800px" id="band">
-            <h2 class="w3-wide">THE BAND</h2>
-            <p class="w3-opacity"><i>We love music</i></p>
-            <p class="w3-justify">We have created a fictional band website. Lorem ipsum dolor sit amet, consectetur
-                adipiscing
-                elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-                nostrud
-                exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-            <div class="w3-row w3-padding-32 w3-section">
-                <div class="w3-col m4 w3-container w3-margin-bottom">
-                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Random Name" style="width:100%"
-                        class="w3-hover-opacity">
+    <!-- ===== THE BAND SECTION ===== -->
+    <div class="w3-container w3-content w3-center w3-padding-64" style="max-width:800px" id="band">
+        <h2 class="w3-wide" data-aos="fade-down">THE BAND</h2>
+        <p class="w3-opacity" data-aos="fade-up"><i>We love music</i></p>
+        <p class="w3-justify" data-aos="fade-up" data-aos-delay="100">We have created a fictional band website. Lorem
+            ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+            magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+            commodo consequat.</p>
+        <div class="w3-row w3-padding-32 w3-section">
+            <div class="w3-col m4 w3-container w3-margin-bottom" data-aos="fade-up" data-aos-delay="0">
+                <div class="band-member-card">
+                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Member 1" style="width:100%">
                     <div class="w3-container w3-white">
-                        <p><b>Name</b></p>
+                        <p><b>John Doe</b></p>
                     </div>
                 </div>
-                <div class="w3-col m4 w3-container w3-margin-bottom">
-                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Random Name" style="width:100%"
-                        class="w3-hover-opacity">
+            </div>
+            <div class="w3-col m4 w3-container w3-margin-bottom" data-aos="fade-up" data-aos-delay="150">
+                <div class="band-member-card">
+                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Member 2" style="width:100%">
                     <div class="w3-container w3-white">
-                        <p><b>Name</b></p>
+                        <p><b>Jane Smith</b></p>
                     </div>
                 </div>
-                <div class="w3-col m4 w3-container w3-margin-bottom">
-                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Random Name" style="width:100%"
-                        class="w3-hover-opacity">
+            </div>
+            <div class="w3-col m4 w3-container w3-margin-bottom" data-aos="fade-up" data-aos-delay="300">
+                <div class="band-member-card">
+                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Member 3" style="width:100%">
                     <div class="w3-container w3-white">
-                        <p><b>Name</b></p>
+                        <p><b>Mike Johnson</b></p>
                     </div>
                 </div>
             </div>
         </div>
+    </div>
 
-        <!-- Tour section -->
-        <div class="w3-black" id="tour">
-            <div class="w3-container w3-content w3-padding-64" style="max-width:800px">
-                <h2 class="w3-wide w3-center">TOUR DATES</h2>
-                <p class="w3-opacity w3-center"><i>Remember to book your tickets!</i></p><br>
-                <ul class="w3-ul w3-border w3-white w3-text-grey">
-                    <li class="w3-padding-16"><span class="w3-tag w3-red w3-margin-left w3-margin-right">Sold out</span>
-                        September
-                        <span class="w3-right">Fri 27 Nov 2016</span>
-                    </li>
-                    <li class="w3-padding-16"><span class="w3-tag w3-red w3-margin-left w3-margin-right">Sold out</span>
-                        October
-                        <span class="w3-right">Sat 28 Nov 2016</span>
-                    </li>
-                    <li class="w3-padding-16"><span class="w3-badge w3-right">3</span> November</li>
-                </ul>
+    <!-- ===== TOUR SECTION ===== -->
+    <div class="w3-black" id="tour">
+        <div class="w3-container w3-content w3-padding-64" style="max-width:800px">
+            <h2 class="w3-wide w3-center" data-aos="fade-down">TOUR DATES</h2>
+            <p class="w3-opacity w3-center" data-aos="fade-up"><i>Remember to book your tickets!</i></p><br>
 
-                <div class="w3-row-padding w3-padding-32 w3-section">
-                    <div class="w3-col m4 w3-margin-bottom">
-                        <div class="w3-card-4 w3-container w3-white">
-                            <img src="https://www.w3schools.com/w3images/newyork.jpg" alt="New York" style="width:100%">
-                            <div class="w3-container">
-                                <p><b>New York</b></p>
-                                <p class="w3-opacity">Fri 27 Nov 2016</p>
-                                <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
-                                <button class="w3-button w3-black w3-margin-bottom"
-                                    onclick="document.getElementById('ticketModal').style.display='block'">Buy
-                                    Tickets</button>
-                            </div>
+            <!-- Tour List -->
+            <ul class="w3-ul w3-border w3-white w3-text-grey tour-list" data-aos="fade-up" data-aos-delay="100">
+                <li class="w3-padding-16 tour-list-item">
+                    <span class="w3-tag w3-red w3-margin-left w3-margin-right">Sold Out!</span>
+                    September
+                    <span class="w3-right">Fri 27 Nov 2016</span>
+                </li>
+                <li class="w3-padding-16 tour-list-item">
+                    <span class="w3-tag w3-red w3-margin-left w3-margin-right">Sold Out!</span>
+                    October
+                    <span class="w3-right">Sat 28 Nov 2016</span>
+                </li>
+                <li class="w3-padding-16 tour-list-item">
+                    <span class="w3-badge w3-right">3</span> November
+                </li>
+            </ul>
+
+            <!-- Tour Cards -->
+            <div class="w3-row-padding w3-padding-32 w3-section">
+                <div class="w3-col m4 w3-margin-bottom" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="w3-card-4 w3-white tour-card">
+                        <img src="https://www.w3schools.com/w3images/paris.jpg" alt="Paris" style="width:100%">
+                        <div class="w3-container">
+                            <p><b><i>Paris</i></b></p>
+                            <p class="w3-opacity"><i>Friday 27 November 2015</i></p>
+                            <button class="w3-button w3-black w3-margin-bottom buy-btn"
+                                data-bs-toggle="modal" data-bs-target="#ticketModal">Buy Tickets</button>
                         </div>
                     </div>
-                    <div class="w3-col m4 w3-margin-bottom">
-                        <div class="w3-card-4 w3-container w3-white">
-                            <img src="https://www.w3schools.com/w3images/paris.jpg" alt="Paris" style="width:100%">
-                            <div class="w3-container">
-                                <p><b>Paris</b></p>
-                                <p class="w3-opacity">Sat 28 Nov 2016</p>
-                                <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
-                                <button class="w3-button w3-black w3-margin-bottom"
-                                    onclick="document.getElementById('ticketModal').style.display='block'">Buy
-                                    Tickets</button>
-                            </div>
+                </div>
+                <div class="w3-col m4 w3-margin-bottom" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="w3-card-4 w3-white tour-card">
+                        <img src="https://www.w3schools.com/w3images/newyork.jpg" alt="New York" style="width:100%">
+                        <div class="w3-container">
+                            <p><b><i>New York</i></b></p>
+                            <p class="w3-opacity"><i>Saturday 28 November 2015</i></p>
+                            <button class="w3-button w3-black w3-margin-bottom buy-btn"
+                                data-bs-toggle="modal" data-bs-target="#ticketModal">Buy Tickets</button>
                         </div>
                     </div>
-                    <div class="w3-col m4 w3-margin-bottom">
-                        <div class="w3-card-4 w3-container w3-white">
-                            <img src="https://www.w3schools.com/w3images/sanfran.jpg" alt="San Francisco"
-                                style="width:100%">
-                            <div class="w3-container">
-                                <p><b>San Francisco</b></p>
-                                <p class="w3-opacity">Sun 29 Nov 2016</p>
-                                <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
-                                <button class="w3-button w3-black w3-margin-bottom"
-                                    onclick="document.getElementById('ticketModal').style.display='block'">Buy
-                                    Tickets</button>
-                            </div>
+                </div>
+                <div class="w3-col m4 w3-margin-bottom" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="w3-card-4 w3-white tour-card">
+                        <img src="https://www.w3schools.com/w3images/sanfran.jpg" alt="San Francisco" style="width:100%">
+                        <div class="w3-container">
+                            <p><b><i>San Francisco</i></b></p>
+                            <p class="w3-opacity"><i>Sunday 29 November 2015</i></p>
+                            <button class="w3-button w3-black w3-margin-bottom buy-btn"
+                                data-bs-toggle="modal" data-bs-target="#ticketModal">Buy Tickets</button>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+    </div>
 
-        <!-- Ticket Modal -->
-        <div id="ticketModal" class="w3-modal">
-            <div class="w3-modal-content w3-animate-zoom" style="padding:32px">
-                <div class="w3-container w3-white w3-margin w3-margin-0">
-                    <span onclick="document.getElementById('ticketModal').style.display='none'"
-                        class="w3-button w3-display-topright">&times;</span>
-                    <h2 class="w3-wide">Tickets, $15 per person</h2>
-                    <p>Phasellus felis tellus, elementum at dignissim sit amet, nonummy nec, rhoncus sit amet, est.</p>
+    <!-- ===== BOOTSTRAP TICKET MODAL ===== -->
+    <div class="modal fade" id="ticketModal" tabindex="-1" aria-labelledby="ticketModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 shadow-lg">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold" id="ticketModalLabel">🎟 Tickets — $15 per person</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="text-muted">Phasellus felis tellus, elementum at dignissim sit amet, nonummy nec, rhoncus sit amet, est.</p>
                     <form onsubmit="return false;">
-                        <input class="w3-input w3-border w3-margin-bottom" type="text" placeholder="How many?">
-                        <button class="w3-button w3-block w3-teal w3-padding-16 w3-margin-bottom"
-                            onclick="document.getElementById('ticketModal').style.display='none'">PAY <i
-                                class="fa fa-credit-card"></i></button>
+                        <div class="form-floating mb-3">
+                            <input type="number" class="form-control" id="ticketQty" placeholder="1" min="1">
+                            <label for="ticketQty">How many tickets?</label>
+                        </div>
+                        <button class="btn btn-dark w-100 py-3 fw-bold" data-bs-dismiss="modal">
+                            PAY <i class="fa fa-credit-card ms-2"></i>
+                        </button>
                     </form>
                 </div>
-                <div class="w3-container w3-light-black w3-padding-32 w3-modal-action">
-                    <button onclick="document.getElementById('ticketModal').style.display='none'"
-                        class="w3-button w3-black w3-padding-large"> Close <i class="fa fa-remove"></i></button>
+                <div class="modal-footer border-0 pt-0">
+                    <button class="btn btn-outline-secondary" data-bs-dismiss="modal">
+                        Close <i class="fa fa-times ms-1"></i>
+                    </button>
                 </div>
             </div>
         </div>
+    </div>
 
-        <!-- Contact section -->
-        <div class="w3-container w3-content w3-padding-64" style="max-width:800px" id="contact">
-            <h2 class="w3-wide w3-center">CONTACT</h2>
-            <p class="w3-opacity w3-center"><i>Fan? Drop a note!</i></p>
-            <div class="w3-row w3-padding-32">
-                <div class="w3-col m6 w3-large w3-margin-bottom">
-                    <i class="fa fa-map-marker" style="width:30px"></i> Chicago, US<br>
-                    <i class="fa fa-phone" style="width:30px"></i> Phone: +00 151515<br>
-                    <i class="fa fa-envelope" style="width:30px"></i> Email: mail@mail.com<br>
-                </div>
-                <div class="w3-col m6">
-                    <form action="/action_page.php" target="_blank">
-                        <div class="w3-row-padding" style="margin:0 -16px 8px -16px">
-                            <div class="w3-half">
-                                <input class="w3-input w3-border" type="text" placeholder="Name" required name="Name">
-                            </div>
-                            <div class="w3-half">
-                                <input class="w3-input w3-border" type="email" placeholder="Email" required
-                                    name="Email">
+    <!-- ===== CONTACT SECTION ===== -->
+    <div class="w3-container w3-content w3-padding-64" style="max-width:800px" id="contact">
+        <h2 class="w3-wide w3-center" data-aos="fade-down">CONTACT</h2>
+        <p class="w3-opacity w3-center" data-aos="fade-up"><i>Fan? Drop a note!</i></p>
+        <div class="w3-row w3-padding-32">
+            <div class="w3-col m6 w3-large w3-margin-bottom" data-aos="fade-right">
+                <i class="fa fa-map-marker" style="width:30px"></i> Chicago, US<br>
+                <i class="fa fa-phone" style="width:30px"></i> Phone: +00 151515<br>
+                <i class="fa fa-envelope" style="width:30px"></i> Email: mail@mail.com<br>
+            </div>
+            <div class="w3-col m6" data-aos="fade-left">
+                <form action="/action_page.php" target="_blank">
+                    <!-- Floating Labels -->
+                    <div class="row g-3 mb-3">
+                        <div class="col-6">
+                            <div class="form-floating">
+                                <input type="text" class="form-control contact-input" id="contactName"
+                                    placeholder="Name" required name="Name">
+                                <label for="contactName">Name</label>
                             </div>
                         </div>
-                        <input class="w3-input w3-border" type="text" placeholder="Message" required name="Message">
-                        <button
-                            class="w3-button w3-left w3-section w3-padding-16 w3-white w3-border w3-border-red w3-text-red"
-                            type="submit">SEND</button>
-                    </form>
-                </div>
+                        <div class="col-6">
+                            <div class="form-floating">
+                                <input type="email" class="form-control contact-input" id="contactEmail"
+                                    placeholder="Email" required name="Email">
+                                <label for="contactEmail">Email</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-floating mb-3">
+                        <input type="text" class="form-control contact-input" id="contactMsg"
+                            placeholder="Message" required name="Message">
+                        <label for="contactMsg">Message</label>
+                    </div>
+                    <button class="btn send-btn px-4 py-2 fw-bold" type="submit">SEND <i class="fa fa-paper-plane ms-1"></i></button>
+                </form>
             </div>
         </div>
+    </div>
 
-        <!-- Image of location/map -->
-        <img src="https://www.w3schools.com/w3images/map.jpg" class="w3-image w3-greyscale-min" style="width:100%">
+    <!-- ===== MAP ===== -->
+    <div class="map-wrapper" data-aos="fade-up">
+        <img src="https://www.w3schools.com/w3images/map.jpg" class="map-img w3-image" style="width:100%" alt="Map">
+    </div>
 
-        <!-- Footer -->
-        <footer class="w3-container w3-padding-32 w3-center w3-opacity"
-            style="margin-top:64px;background-color:#f1f1f1">
-            <p class="w3-medium">Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank"
-                    class="w3-hover-text-green">w3.css</a></p>
-        </footer>
-        <script>
-            // Automatic Slideshow - change image every 7 seconds
-            var myIndex = 0;
-            carousel();
+    <!-- ===== FOOTER ===== -->
+    <footer class="w3-center w3-padding-32" id="footer">
+        <div class="social-icons mb-3">
+            <a href="#" class="social-icon" title="Facebook"><i class="fa fa-facebook"></i></a>
+            <a href="#" class="social-icon" title="Twitter"><i class="fa fa-twitter"></i></a>
+            <a href="#" class="social-icon" title="Instagram"><i class="fa fa-instagram"></i></a>
+            <a href="#" class="social-icon" title="YouTube"><i class="fa fa-youtube"></i></a>
+        </div>
+        <p class="w3-medium" style="color:#aaa">Powered by <a href="https://www.w3schools.com/w3css/default.asp"
+                target="_blank" class="w3-hover-text-green">w3.css</a></p>
+    </footer>
 
-            function carousel() {
-                var i;
-                var x = document.getElementsByClassName("mySlides");
-                for (i = 0; i < x.length; i++) {
-                    x[i].style.display = "none";
+    <!-- ===== SCRIPTS ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+        // ── Khởi động AOS ──
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 80
+        });
+
+        // ── SLIDER ──
+        let currentIndex = 0;
+        const slides = document.getElementsByClassName("mySlides");
+
+        function showSlide(index) {
+            if (index >= slides.length) currentIndex = 0;
+            if (index < 0) currentIndex = slides.length - 1;
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+                // reset animate.css classes
+                const cap = slides[i].querySelector(".slide-caption");
+                if (cap) {
+                    cap.querySelectorAll(".animate__animated").forEach(el => {
+                        el.classList.remove("animate__fadeInUp");
+                        void el.offsetWidth; // reflow
+                    });
                 }
-                myIndex++;
-                if (myIndex > x.length) { myIndex = 1 }
-                x[myIndex - 1].style.display = "block";
-                setTimeout(carousel, 7000);
             }
-
-            // Used to open and close the contact form / Modal
-            function onClick(element) {
-                document.getElementById("demo").style.display = "block";
-                element.style.display = "none";
+            slides[currentIndex].style.display = "block";
+            // trigger animation on active slide caption
+            const activeCap = slides[currentIndex].querySelector(".slide-caption");
+            if (activeCap) {
+                activeCap.querySelectorAll(".animate__animated").forEach(el => {
+                    el.classList.add("animate__fadeInUp");
+                });
             }
+        }
 
-            function closeDemo() {
-                document.getElementById("demo").style.display = "none";
-                document.getElementById("myBtn").style.display = "block";
+        function changeSlide(step) {
+            currentIndex += step;
+            showSlide(currentIndex);
+        }
+
+        showSlide(currentIndex);
+        setInterval(function () {
+            currentIndex++;
+            showSlide(currentIndex);
+        }, 4000);
+
+        // ── Navbar scroll effect ──
+        window.onscroll = function () {
+            const navbar = document.getElementById("myNavbar");
+            if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+                navbar.classList.add("scrolled");
+            } else {
+                navbar.classList.remove("scrolled");
             }
-
-            // change style when scroll down
-            window.onscroll = function () {
-                myFunction()
-            };
-
-            function myFunction() {
-                var navbar = document.getElementById("myNavbar");
-                if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
-                    navbar.className = "w3-bar w3-card w3-animate-top w3-black";
-                } else {
-                    navbar.className = "w3-bar w3-card w3-animate-top";
-                }
-            }
-        </script>
+        };
+    </script>
 </body>
-
 </html>
