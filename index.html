@@ -18,6 +18,14 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
     <!-- AOS - Animation on Scroll -->
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <!-- Tailwind CSS (effects & fine-tuning) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            corePlugins: { preflight: false },
+            prefix: 'tw-'
+        }
+    </script>
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="./assets/css/styles.css">
@@ -27,9 +35,9 @@
 
     <!-- ===== NAVBAR ===== -->
     <header>
-        <nav id="myNavbar" class="navbar navbar-expand-lg navbar-dark bg-dark shadow-lg py-3 fixed-top">
+        <nav id="myNavbar" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top tw-transition-all tw-duration-300 tw-backdrop-blur-sm" style="background:rgba(0,0,0,.92)">
             <div class="container">
-                <a class="navbar-brand fw-bold fs-3 text-warning" href="#"> The Band </a>
+                <a class="navbar-brand fw-bold fs-3 text-warning tw-tracking-widest tw-transition-all tw-duration-300 hover:tw-text-yellow-300" href="#"> The Band </a>
                 <button class="navbar-toggler border-0 shadow-none mobile-menu-btn" type="button"
                     data-bs-toggle="collapse" data-bs-target="#navbarNav">
                     <span class="navbar-toggler-icon"></span>
@@ -44,10 +52,10 @@
                         <li class="nav-item dropdown mx-2">
                             <a class="nav-link dropdown-toggle fw-bold" href="#" role="button"
                                 data-bs-toggle="dropdown">More</a>
-                            <ul class="dropdown-menu subnav shadow border-0 rounded-4">
-                                <li><a class="dropdown-item" href="#">Merchandise</a></li>
-                                <li><a class="dropdown-item" href="#">Extras</a></li>
-                                <li><a class="dropdown-item" href="#">Media</a></li>
+                            <ul class="dropdown-menu subnav shadow border-0 rounded-4 tw-shadow-xl">
+                                <li><a class="dropdown-item tw-transition-colors tw-duration-200" href="#">Merchandise</a></li>
+                                <li><a class="dropdown-item tw-transition-colors tw-duration-200" href="#">Extras</a></li>
+                                <li><a class="dropdown-item tw-transition-colors tw-duration-200" href="#">Media</a></li>
                             </ul>
                         </li>
                         <!-- Search -->
@@ -96,7 +104,7 @@
     </div>
 
     <!-- ===== THE BAND SECTION ===== -->
-    <div class="w3-container w3-content w3-center w3-padding-64" style="max-width:800px" id="band">
+    <div class="w3-container w3-content w3-center w3-padding-64 tw-bg-gray-50" style="max-width:800px" id="band">
         <h2 class="w3-wide" data-aos="fade-down">THE BAND</h2>
         <p class="w3-opacity" data-aos="fade-up"><i>We love music</i></p>
         <p class="w3-justify" data-aos="fade-up" data-aos-delay="100">We have created a fictional band website. Lorem
@@ -105,26 +113,26 @@
             commodo consequat.</p>
         <div class="w3-row w3-padding-32 w3-section">
             <div class="w3-col m4 w3-container w3-margin-bottom" data-aos="fade-up" data-aos-delay="0">
-                <div class="band-member-card">
-                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Member 1" style="width:100%">
-                    <div class="w3-container w3-white">
-                        <p><b>John Doe</b></p>
+                <div class="band-member-card tw-rounded-xl tw-overflow-hidden tw-shadow-md hover:tw-shadow-2xl tw-transition-all tw-duration-300">
+                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Member 1" style="width:100%" class="tw-block hover:tw-scale-105 tw-transition-transform tw-duration-500">
+                    <div class="w3-container w3-white tw-py-3">
+                        <p class="tw-font-bold tw-tracking-wide">John Doe</p>
                     </div>
                 </div>
             </div>
             <div class="w3-col m4 w3-container w3-margin-bottom" data-aos="fade-up" data-aos-delay="150">
-                <div class="band-member-card">
-                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Member 2" style="width:100%">
-                    <div class="w3-container w3-white">
-                        <p><b>Jane Smith</b></p>
+                <div class="band-member-card tw-rounded-xl tw-overflow-hidden tw-shadow-md hover:tw-shadow-2xl tw-transition-all tw-duration-300">
+                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Member 2" style="width:100%" class="tw-block hover:tw-scale-105 tw-transition-transform tw-duration-500">
+                    <div class="w3-container w3-white tw-py-3">
+                        <p class="tw-font-bold tw-tracking-wide">Jane Smith</p>
                     </div>
                 </div>
             </div>
             <div class="w3-col m4 w3-container w3-margin-bottom" data-aos="fade-up" data-aos-delay="300">
-                <div class="band-member-card">
-                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Member 3" style="width:100%">
-                    <div class="w3-container w3-white">
-                        <p><b>Mike Johnson</b></p>
+                <div class="band-member-card tw-rounded-xl tw-overflow-hidden tw-shadow-md hover:tw-shadow-2xl tw-transition-all tw-duration-300">
+                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Member 3" style="width:100%" class="tw-block hover:tw-scale-105 tw-transition-transform tw-duration-500">
+                    <div class="w3-container w3-white tw-py-3">
+                        <p class="tw-font-bold tw-tracking-wide">Mike Johnson</p>
                     </div>
                 </div>
             </div>
@@ -139,52 +147,52 @@
 
             <!-- Tour List -->
             <ul class="w3-ul w3-border w3-white w3-text-grey tour-list" data-aos="fade-up" data-aos-delay="100">
-                <li class="w3-padding-16 tour-list-item">
-                    <span class="w3-tag w3-red w3-margin-left w3-margin-right">Sold Out!</span>
+                <li class="w3-padding-16 tour-list-item tw-transition-all tw-duration-200 hover:tw-bg-yellow-50 hover:tw-pl-6">
+                    <span class="w3-tag w3-red w3-margin-left w3-margin-right tw-rounded-full tw-text-xs tw-font-bold">Sold Out!</span>
                     September
-                    <span class="w3-right">Fri 27 Nov 2016</span>
+                    <span class="w3-right tw-text-gray-400">Fri 27 Nov 2016</span>
                 </li>
-                <li class="w3-padding-16 tour-list-item">
-                    <span class="w3-tag w3-red w3-margin-left w3-margin-right">Sold Out!</span>
+                <li class="w3-padding-16 tour-list-item tw-transition-all tw-duration-200 hover:tw-bg-yellow-50 hover:tw-pl-6">
+                    <span class="w3-tag w3-red w3-margin-left w3-margin-right tw-rounded-full tw-text-xs tw-font-bold">Sold Out!</span>
                     October
-                    <span class="w3-right">Sat 28 Nov 2016</span>
+                    <span class="w3-right tw-text-gray-400">Sat 28 Nov 2016</span>
                 </li>
-                <li class="w3-padding-16 tour-list-item">
-                    <span class="w3-badge w3-right">3</span> November
+                <li class="w3-padding-16 tour-list-item tw-transition-all tw-duration-200 hover:tw-bg-yellow-50 hover:tw-pl-6">
+                    <span class="w3-badge w3-right tw-bg-yellow-400 tw-text-black">3</span> November
                 </li>
             </ul>
 
             <!-- Tour Cards -->
             <div class="w3-row-padding w3-padding-32 w3-section">
                 <div class="w3-col m4 w3-margin-bottom" data-aos="zoom-in" data-aos-delay="0">
-                    <div class="w3-card-4 w3-white tour-card">
-                        <img src="https://www.w3schools.com/w3images/paris.jpg" alt="Paris" style="width:100%">
-                        <div class="w3-container">
-                            <p><b><i>Paris</i></b></p>
-                            <p class="w3-opacity"><i>Friday 27 November 2015</i></p>
-                            <button class="w3-button w3-black w3-margin-bottom buy-btn"
+                    <div class="w3-card-4 w3-white tour-card tw-rounded-xl tw-overflow-hidden tw-shadow-lg hover:tw-shadow-2xl tw-transition-all tw-duration-300 hover:tw--translate-y-2">
+                        <img src="https://www.w3schools.com/w3images/paris.jpg" alt="Paris" style="width:100%" class="tw-block hover:tw-scale-105 tw-transition-transform tw-duration-500">
+                        <div class="w3-container tw-py-4">
+                            <p class="tw-font-bold tw-italic tw-text-gray-800">Paris</p>
+                            <p class="w3-opacity tw-text-sm"><i>Friday 27 November 2015</i></p>
+                            <button class="w3-button w3-black w3-margin-bottom buy-btn tw-tracking-widest tw-text-xs tw-transition-all tw-duration-300 hover:tw-bg-yellow-400 hover:tw-text-black"
                                 data-bs-toggle="modal" data-bs-target="#ticketModal">Buy Tickets</button>
                         </div>
                     </div>
                 </div>
                 <div class="w3-col m4 w3-margin-bottom" data-aos="zoom-in" data-aos-delay="150">
-                    <div class="w3-card-4 w3-white tour-card">
-                        <img src="https://www.w3schools.com/w3images/newyork.jpg" alt="New York" style="width:100%">
-                        <div class="w3-container">
-                            <p><b><i>New York</i></b></p>
-                            <p class="w3-opacity"><i>Saturday 28 November 2015</i></p>
-                            <button class="w3-button w3-black w3-margin-bottom buy-btn"
+                    <div class="w3-card-4 w3-white tour-card tw-rounded-xl tw-overflow-hidden tw-shadow-lg hover:tw-shadow-2xl tw-transition-all tw-duration-300 hover:tw--translate-y-2">
+                        <img src="https://www.w3schools.com/w3images/newyork.jpg" alt="New York" style="width:100%" class="tw-block hover:tw-scale-105 tw-transition-transform tw-duration-500">
+                        <div class="w3-container tw-py-4">
+                            <p class="tw-font-bold tw-italic tw-text-gray-800">New York</p>
+                            <p class="w3-opacity tw-text-sm"><i>Saturday 28 November 2015</i></p>
+                            <button class="w3-button w3-black w3-margin-bottom buy-btn tw-tracking-widest tw-text-xs tw-transition-all tw-duration-300 hover:tw-bg-yellow-400 hover:tw-text-black"
                                 data-bs-toggle="modal" data-bs-target="#ticketModal">Buy Tickets</button>
                         </div>
                     </div>
                 </div>
                 <div class="w3-col m4 w3-margin-bottom" data-aos="zoom-in" data-aos-delay="300">
-                    <div class="w3-card-4 w3-white tour-card">
-                        <img src="https://www.w3schools.com/w3images/sanfran.jpg" alt="San Francisco" style="width:100%">
-                        <div class="w3-container">
-                            <p><b><i>San Francisco</i></b></p>
-                            <p class="w3-opacity"><i>Sunday 29 November 2015</i></p>
-                            <button class="w3-button w3-black w3-margin-bottom buy-btn"
+                    <div class="w3-card-4 w3-white tour-card tw-rounded-xl tw-overflow-hidden tw-shadow-lg hover:tw-shadow-2xl tw-transition-all tw-duration-300 hover:tw--translate-y-2">
+                        <img src="https://www.w3schools.com/w3images/sanfran.jpg" alt="San Francisco" style="width:100%" class="tw-block hover:tw-scale-105 tw-transition-transform tw-duration-500">
+                        <div class="w3-container tw-py-4">
+                            <p class="tw-font-bold tw-italic tw-text-gray-800">San Francisco</p>
+                            <p class="w3-opacity tw-text-sm"><i>Sunday 29 November 2015</i></p>
+                            <button class="w3-button w3-black w3-margin-bottom buy-btn tw-tracking-widest tw-text-xs tw-transition-all tw-duration-300 hover:tw-bg-yellow-400 hover:tw-text-black"
                                 data-bs-toggle="modal" data-bs-target="#ticketModal">Buy Tickets</button>
                         </div>
                     </div>
@@ -196,25 +204,25 @@
     <!-- ===== BOOTSTRAP TICKET MODAL ===== -->
     <div class="modal fade" id="ticketModal" tabindex="-1" aria-labelledby="ticketModalLabel" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content rounded-4 shadow-lg">
+            <div class="modal-content rounded-4 shadow-lg tw-ring-1 tw-ring-yellow-400/30">
                 <div class="modal-header border-0 pb-0">
-                    <h5 class="modal-title fw-bold" id="ticketModalLabel">🎟 Tickets — $15 per person</h5>
+                    <h5 class="modal-title fw-bold tw-tracking-wide" id="ticketModalLabel">🎟 Tickets — $15 per person</h5>
                     <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                 </div>
-                <div class="modal-body">
-                    <p class="text-muted">Phasellus felis tellus, elementum at dignissim sit amet, nonummy nec, rhoncus sit amet, est.</p>
+                <div class="modal-body tw-px-6">
+                    <p class="text-muted tw-text-sm">Phasellus felis tellus, elementum at dignissim sit amet, nonummy nec, rhoncus sit amet, est.</p>
                     <form onsubmit="return false;">
                         <div class="form-floating mb-3">
-                            <input type="number" class="form-control" id="ticketQty" placeholder="1" min="1">
+                            <input type="number" class="form-control tw-ring-1 tw-ring-gray-200 focus:tw-ring-2 focus:tw-ring-yellow-400 tw-transition-all" id="ticketQty" placeholder="1" min="1">
                             <label for="ticketQty">How many tickets?</label>
                         </div>
-                        <button class="btn btn-dark w-100 py-3 fw-bold" data-bs-dismiss="modal">
+                        <button class="btn btn-dark w-100 py-3 fw-bold tw-tracking-widest tw-transition-all tw-duration-300 hover:tw-bg-yellow-400 hover:tw-text-black hover:tw-border-yellow-400" data-bs-dismiss="modal">
                             PAY <i class="fa fa-credit-card ms-2"></i>
                         </button>
                     </form>
                 </div>
                 <div class="modal-footer border-0 pt-0">
-                    <button class="btn btn-outline-secondary" data-bs-dismiss="modal">
+                    <button class="btn btn-outline-secondary tw-transition-all tw-duration-200 hover:tw-scale-95" data-bs-dismiss="modal">
                         Close <i class="fa fa-times ms-1"></i>
                     </button>
                 </div>
@@ -238,25 +246,25 @@
                     <div class="row g-3 mb-3">
                         <div class="col-6">
                             <div class="form-floating">
-                                <input type="text" class="form-control contact-input" id="contactName"
+                                <input type="text" class="form-control contact-input tw-transition-all tw-duration-300 focus:tw-ring-2 focus:tw-ring-yellow-400" id="contactName"
                                     placeholder="Name" required name="Name">
                                 <label for="contactName">Name</label>
                             </div>
                         </div>
                         <div class="col-6">
                             <div class="form-floating">
-                                <input type="email" class="form-control contact-input" id="contactEmail"
+                                <input type="email" class="form-control contact-input tw-transition-all tw-duration-300 focus:tw-ring-2 focus:tw-ring-yellow-400" id="contactEmail"
                                     placeholder="Email" required name="Email">
                                 <label for="contactEmail">Email</label>
                             </div>
                         </div>
                     </div>
                     <div class="form-floating mb-3">
-                        <input type="text" class="form-control contact-input" id="contactMsg"
+                        <input type="text" class="form-control contact-input tw-transition-all tw-duration-300 focus:tw-ring-2 focus:tw-ring-yellow-400" id="contactMsg"
                             placeholder="Message" required name="Message">
                         <label for="contactMsg">Message</label>
                     </div>
-                    <button class="btn send-btn px-4 py-2 fw-bold" type="submit">SEND <i class="fa fa-paper-plane ms-1"></i></button>
+                    <button class="btn send-btn px-4 py-2 fw-bold tw-tracking-widest tw-transition-all tw-duration-300 hover:tw-scale-105" type="submit">SEND <i class="fa fa-paper-plane ms-1"></i></button>
                 </form>
             </div>
         </div>
@@ -268,15 +276,15 @@
     </div>
 
     <!-- ===== FOOTER ===== -->
-    <footer class="w3-center w3-padding-32" id="footer">
-        <div class="social-icons mb-3">
-            <a href="#" class="social-icon" title="Facebook"><i class="fa fa-facebook"></i></a>
-            <a href="#" class="social-icon" title="Twitter"><i class="fa fa-twitter"></i></a>
-            <a href="#" class="social-icon" title="Instagram"><i class="fa fa-instagram"></i></a>
-            <a href="#" class="social-icon" title="YouTube"><i class="fa fa-youtube"></i></a>
+    <footer class="w3-center w3-padding-32 tw-bg-gray-950 tw-border-t tw-border-yellow-400/20" id="footer">
+        <div class="social-icons mb-3 tw-flex tw-justify-center tw-gap-4">
+            <a href="#" class="social-icon tw-w-11 tw-h-11 tw-flex tw-items-center tw-justify-center tw-rounded-full tw-bg-gray-800 tw-text-gray-400 tw-transition-all tw-duration-300 hover:tw-bg-yellow-400 hover:tw-text-black hover:tw--translate-y-1" title="Facebook"><i class="fa fa-facebook"></i></a>
+            <a href="#" class="social-icon tw-w-11 tw-h-11 tw-flex tw-items-center tw-justify-center tw-rounded-full tw-bg-gray-800 tw-text-gray-400 tw-transition-all tw-duration-300 hover:tw-bg-yellow-400 hover:tw-text-black hover:tw--translate-y-1" title="Twitter"><i class="fa fa-twitter"></i></a>
+            <a href="#" class="social-icon tw-w-11 tw-h-11 tw-flex tw-items-center tw-justify-center tw-rounded-full tw-bg-gray-800 tw-text-gray-400 tw-transition-all tw-duration-300 hover:tw-bg-yellow-400 hover:tw-text-black hover:tw--translate-y-1" title="Instagram"><i class="fa fa-instagram"></i></a>
+            <a href="#" class="social-icon tw-w-11 tw-h-11 tw-flex tw-items-center tw-justify-center tw-rounded-full tw-bg-gray-800 tw-text-gray-400 tw-transition-all tw-duration-300 hover:tw-bg-yellow-400 hover:tw-text-black hover:tw--translate-y-1" title="YouTube"><i class="fa fa-youtube"></i></a>
         </div>
-        <p class="w3-medium" style="color:#aaa">Powered by <a href="https://www.w3schools.com/w3css/default.asp"
-                target="_blank" class="w3-hover-text-green">w3.css</a></p>
+        <p class="tw-text-sm tw-text-gray-500 tw-mt-2">Powered by <a href="https://www.w3schools.com/w3css/default.asp"
+                target="_blank" class="tw-text-yellow-400 hover:tw-text-yellow-300 tw-transition-colors">w3.css</a></p>
     </footer>
 
     <!-- ===== SCRIPTS ===== -->
